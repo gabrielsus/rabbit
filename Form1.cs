@@ -40,6 +40,7 @@ namespace Rabbit
                     rt1.AppendText($"No se encontró administrador con matrícula: {matricula}\r\n");
                 }
             }
+            MessageBox.Show("Consulta finalizada.","RPA",MessageBoxButtons.OK,MessageBoxIcon.Information);
         }
 
         private async Task<Administrador> ObtenerAdministradorPorMatriculaAsync(int matricula)
